@@ -95,8 +95,8 @@ Normally a back end is trusted to price orders, reserve stock and validate promo
 |:---:|:---:|:---:|
 | ![Dashboard](screenshots/admin-dashboard.jpg) | ![Products](screenshots/admin-products.jpg) | ![Orders](screenshots/admin-orders.jpg) |
 
-| Coupons | Reviews moderation | Responsive (mobile view) |
-|:---:|:---:|:---:|
+| Coupons |
+|:---:|
 | ![Coupons](screenshots/admin-coupons.jpg)
 
 ---
